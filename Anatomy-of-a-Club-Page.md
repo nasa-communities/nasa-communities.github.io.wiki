@@ -93,7 +93,7 @@ anchors:
 ## Upcoming Events
 ```
 
-## Content Guidelines
+## Content Formatting Examples
 
 ### Events Lists:
 ```markdown
@@ -149,13 +149,16 @@ Email: [name@nasa.gov](mailto:name@nasa.gov)
 ## Common Issues and Solutions
 
 **Problem**: Navigation links don't work
-**Solution**: Ensure anchor names match exactly between front matter and section headings (case-sensitive, use hyphens for spaces). You can check this by going to the "Preview" tab, hovering over a section heading, and seeing where it links (after the `#` in the URL).
+
+> **Solution**: Ensure anchor names match exactly between front matter and section headings (case-sensitive, use hyphens for spaces). You can check this by going to the "Preview" tab, hovering over a section heading, and seeing where it links (after the `#` in the URL).
 
 **Problem**: Images don't display
-**Solution**: Check file path and ensure image exists in `/assets/images/` directory
+
+> **Solution**: Check file path and ensure image exists in `/assets/images/` directory
 
 **Problem**: Front matter errors
-**Solution**: Ensure proper YAML syntax with correct indentation and no tabs
+
+> **Solution**: Ensure proper YAML syntax with correct indentation and no tabs
 
 ## Example Template
 
@@ -211,5 +214,3 @@ Information about joining the club, fees, benefits...
 **President:** Name<br>
 Email: [name@nasa.gov](mailto:name@nasa.gov)
 ```
-
-This documentation should help users create and maintain club pages effectively. Let me know if you need any clarification or additional sections!
