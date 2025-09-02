@@ -18,6 +18,8 @@ description: Brief description of the club's purpose
 thumbnail: club_logo.jpg
 categories: goddard
 
+layout: club
+
 contact-email: primary.contact@nasa.gov
 
 socials:
@@ -28,7 +30,10 @@ socials:
   youtube: https://youtube.com/clubname
   flickr: https://www.flickr.com/photos/clubname
 
-layout: club
+anchors:
+  - { text: Section Name, anchor: section-anchor }
+  - { text: Another Section, anchor: another-section }
+
 ---
 ```
 
