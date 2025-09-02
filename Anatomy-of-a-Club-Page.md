@@ -2,8 +2,21 @@ Club pages are created using Markdown files with a specific structure. Each club
 
 ## File Structure and Location
 
-1. Create a new `.markdown` file in the appropriate directory (`_clubs/` for published club pages, `_draft_clubs/` for unpublished/in-progress pages)
-2. Give the file a brief name using lowercase letters, with hyphens for spaces, including the NASA Center acronym if there's a potential for confusion: `arc-radio.markdown`
+1. Create a new `.markdown` file in the appropriate directory:
+*  `_clubs/` for published club pages
+*  `_draft_clubs/` for unpublished, in-progress pages
+
+2. Name the file using lowercase letters with hyphens for spaces, ensuring there are no potential conflicts with similar clubs at other centers: 
+*  `gcac.markdown` (Goddard Chinese American Association)
+*  `aarc.markdown` (Ames Amateur Radio Club)
+*  etc.
+
+3. This filename will determine the final URL when published (for pages in the `_clubs/` folder only):
+*  [nasa-communities.org/clubs/gcac/](https://nasa-communities.org/clubs/gcac/)
+*  [nasa-communities.org/clubs/aarc/](https://nasa-communities.org/clubs/aarc/)
+*  etc.
+
+Be careful when editing the existing filename of a club site, as this will result in the URL changing and may break links or bookmarks.
 
 ## Front Matter (Header Section)
 
