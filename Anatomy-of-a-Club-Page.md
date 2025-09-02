@@ -47,9 +47,9 @@ anchors:
 
 ### Optional Fields:
 - `slogan`: Short call to action phrase/slogan that will appear on the club's card on the homepage
-- `categories`: The name of the NASA Center hosting the club or community ("ames" for ARC clubs, "goddard" for GSFC clubs, etc.)
-- `socials`: Social media links (you can comment out (`#`) or delete any lines that aren't needed)
-- `anchors`: Sidebar navigation menu items that link to sections within the page; must specify layout as `club-with-nav`
+- `categories`: The name of the NASA Center hosting the club or community (`ames` for ARC clubs, `goddard` for GSFC clubs, etc.)
+- `socials`: Social media links (you can delete this section or any specific links that aren't needed)
+- `anchors`: Sidebar navigation menu items that link to sections within the page (only works with `club-with-nav` layout)
 
 ## Content Sections
 
