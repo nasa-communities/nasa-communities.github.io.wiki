@@ -104,42 +104,17 @@ Watch highlights from our [2024 Conference Presentation](https://youtube.com/wat
 
 ### When to Use Local Images
 
-Reserve local repository images only for:
+Reserve local GitHub repository images only for:
 
 **Essential Static Content:**
-- Club logo/thumbnail (optimize to <100KB)
-- Small icons or graphics
-- Official badges or certifications
+- Club logo/thumbnail (optimize to <100KB, minimum 300px by 300px)
+- One featured image/photo for club web page (optional)
 
 **Optimization Tips for Local Images:**
 - Use compressed formats (WebP, optimized JPG/PNG)
 - Resize images appropriately (max 800px width for most uses)
 - Keep file sizes under 100KB when possible
 - Use descriptive filenames: `gcac-logo-2024.jpg`
-
-### Content Organization Strategy
-
-#### Recommended Folder Structure on External Platforms:
-
-**Flickr Albums:**
-- "GCAC - Annual Events"
-- "GCAC - Monthly Meetings" 
-- "GCAC - Community Outreach"
-- "GCAC - Historical Photos"
-
-**YouTube Playlists:**
-- "Club Meetings & Presentations"
-- "Guest Speakers"
-- "Tutorial & How-To Videos"
-- "Event Highlights"
-
-#### Consistent Naming Convention:
-```
-GCAC - Event Name - Date
-Examples:
-- "GCAC - Chinese New Year Celebration - Feb 2024"
-- "GCAC - Mid-Autumn Festival - Sep 2024"
-```
 
 ### Privacy and Permissions
 
@@ -150,24 +125,5 @@ Examples:
 - Include photo/video release information in event planning
 
 **Recommended Privacy Settings:**
-- **Public Events**: Public albums/videos with proper descriptions
-- **Member-Only Events**: Private or unlisted content with shared links
-- **Sensitive Content**: Consult with NASA guidelines before posting
-
-### Maintenance Tips
-
-**Regular Updates:**
-- Review and update multimedia links quarterly
-- Remove or update broken links promptly
-- Organize content by year/event type
-- Keep backup copies of important media
-
-**Link Management:**
-```markdown
-<!-- Good: Descriptive link with context -->
-📸 [View 50+ photos from our Chinese New Year celebration](https://flickr.com/photos/gcac/albums/cny2024) featuring traditional performances and community gathering.
-
-<!-- Better: Include date and context for future reference -->
-**February 15, 2024 - Chinese New Year Celebration**  
-📸 [Photo Album](https://flickr.com/photos/gcac/albums/cny2024) | 🎥 [Event Highlights](https://youtube.com/watch?v=abc123)
-```
+- **Public Events**: Public albums/videos with proper descriptions; add links to club web page
+- **Member-Only Events**: Private or unlisted content with shared links; send links to club members directly via email
