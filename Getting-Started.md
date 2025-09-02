@@ -66,11 +66,11 @@ Once granted access, you'll receive the following permissions:
 
 Once you have access, you can edit files directly through GitHub's web interface (no software installation required):
 
-### Start with a draft club page
+### Edit an existing club page
 
 1. **Navigate to Your Club's File**
    - Go to the repository homepage
-   - Browse to find your club's `.md` file, either in the `_clubs` folder for published pages or the `_draft_clubs` folder if not yet published)
+   - Browse to find your club's `.md` file, either in the `_clubs` folder for published pages or the `_draft_clubs` folder if not yet published
    - Click on the filename
 
 2. **Start Editing**
