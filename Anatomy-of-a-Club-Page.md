@@ -81,7 +81,7 @@ Here's how these fields will appear on the club pages:
 
 ## Content Sections
 
-After the front matter, add your club's content using Markdown formatting, starting each new section with an H2 heading (`##`).
+After the front matter, add your club's content using [Markdown formatting](https://github.com/nasa-communities/nasa-communities.github.io/wiki/Content-Formatting-with-Markdown/), starting each new section with an H2 heading (`##`).
 
 ### Recommended Section Structure:
 
@@ -128,58 +128,6 @@ anchors:
 ```
 
 ---
-
-## Content Formatting Examples
-
-### Events Lists:
-```markdown
-- **Date:** Event Name - Brief description
-- **May 1 2024:** Taste of Asian and the Pacific Islands
-```
-
-### Contact Information:
-```markdown
-**President:** Name<br>
-Code XXX<br>
-Phone: (301)XXX-XXXX<br>
-Email: [name@nasa.gov](mailto:name@nasa.gov)
-```
-
-### Tables:
-```markdown
-| Role | Details |
-|------|---------|
-| **President:** | Name<br>Code XXX<br>Email: [email@nasa.gov](mailto:email@nasa.gov) |
-```
-
-### Links:
-- Internal links: `[Link Text](#section-anchor)`
-- External links: `[Link Text](https://example.com)`
-- Email links: `[email@nasa.gov](mailto:email@nasa.gov)`
-
-## Images
-
-1. Place image files in `/images/` directory
-2. Embed in content: `![Alt text](/images/filename.jpg)`
-
-## Best Practices
-
-### Content:
-- Keep descriptions concise but informative
-- Update contact information regularly
-- Include recent activities and upcoming events
-- Maintain consistent formatting across sections
-
-### Technical:
-- Use consistent anchor naming (lowercase, hyphens)
-- Test all links before publishing
-- Ensure proper Markdown syntax
-- Include alt text for images for accessibility
-
-### Navigation:
-- Limit anchors to 5-7 main sections
-- Use clear, descriptive anchor text
-- Order anchors logically (events, membership, past activities, contacts)
 
 ## Common Issues and Solutions
 
