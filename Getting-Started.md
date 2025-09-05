@@ -94,12 +94,12 @@ Once you have access, you can edit files directly through GitHub's web interface
    - Click "Add file" → "Create new file"
 
 2. **Name Your File**
-   - Type the filename: `your-club-name.md`
+   - Type the filename: `your-club-name.markdown`
    - Use lowercase letters and hyphens instead of spaces
-   - Must end with `.md`
+   - Must end with `.markdown` or `.md`
 
 3. **Add Content**
-   - Copy the template from the main documentation
+   - [Copy a page template](https://github.com/nasa-communities/nasa-communities.github.io/wiki/Anatomy-of-a-Club-Page#templates-for-new-club-pages) from the documentation
    - Fill in your club's information
    - Use the "Preview" tab to check formatting
 
