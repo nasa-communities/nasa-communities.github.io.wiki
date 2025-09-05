@@ -75,7 +75,7 @@ Once you have access, you can edit files directly through GitHub's web interface
 
 2. **Start Editing**
    - Click the pencil icon (✏️) in the top right of the file view
-   - Make your changes using Markdown formatting (see main documentation)
+   - Make your changes using [Markdown formatting](https://github.com/nasa-communities/nasa-communities.github.io/wiki/Content-Formatting-with-Markdown)
 
 3. **Preview Your Changes**
    - Click the "Preview" tab to see how your changes will look
