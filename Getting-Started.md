@@ -10,7 +10,7 @@ GitHub is a web-based platform that stores and manages code and documents (like 
 - **Pull Request**: Requesting that your changes be reviewed and added to the main site
 - **Markdown**: A simple text formatting language (like a simplified version of HTML)
 
-## Step 1: Create a GitHub Account
+## Step 1: Create a Free GitHub Account
 
 1. **Go to GitHub.com** (you're already here!) and click the green "Sign up" button in the top right
 
