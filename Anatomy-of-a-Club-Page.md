@@ -34,6 +34,7 @@ categories: goddard
 layout: club
 
 contact-email: primary.contact@nasa.gov
+external-site: https://clubsite.org
 
 socials:
   twitter: https://twitter.com/clubname
@@ -44,8 +45,9 @@ socials:
   flickr: https://www.flickr.com/photos/clubname
 
 anchors:
-  - { text: Section Name, anchor: section-anchor }
-  - { text: Another Section, anchor: another-section }
+  - { text: Section Name, anchor: "#section-anchor" }
+  - { text: Another Section, anchor: "#another-section" }
+  - { text: External Link, anchor: "https://clubsite.org/page" }
 
 ---
 ```
@@ -61,8 +63,19 @@ anchors:
 ### Optional Fields:
 - `slogan`: Short call to action phrase/slogan that will appear on the club's card on the homepage
 - `categories`: The name of the NASA Center hosting the club or community (`ames` for ARC clubs, `goddard` for GSFC clubs, etc.)
+- `external-site`: URL of club website if hosted externally
 - `socials`: Social media links (you can delete this section or any specific links that aren't needed)
-- `anchors`: Sidebar navigation menu items that link to sections within the page (only works with `club-with-nav` layout)
+- `anchors`: Sidebar navigation menu items that can link to sections within the page or external URLs (only works with `club-with-nav` layout)
+
+Here's how these fields will appear on the club pages:
+
+**`club` layout:
+![club layout](https://raw.githubusercontent.com/nasa-communities/nasa-communities.github.io/refs/heads/main/images/wiki_club_page.png "club layout")
+
+**`club-with-nav` layout:
+![club-with-nav layout](https://raw.githubusercontent.com/nasa-communities/nasa-communities.github.io/refs/heads/main/images/wiki_club_with_nav.png "club-with-nav")
+
+---
 
 ## Content Sections
 
@@ -84,11 +97,11 @@ Use this format for each major section:
 ```markdown
 ---
 
-## Section Title
+## Section Title (H2)
 
 Your content here...
 
-### Subsection Title
+### Subsection Title (H3)
 
 To break up longer sections as needed.
 
@@ -99,17 +112,20 @@ To break up longer sections as needed.
 
 For sections you want in the navigation menu:
 
-1. Add the anchor to the front matter `anchors` list
-2. Use the anchor name as the section heading, with spaces replaced by hyphens and converted to lowercase:
+1. Make sure `layout` is set to `club-with-nav` in the front matter
+2. Add the anchor to the front matter `anchors` list
+3. Use the anchor name as the section heading, with spaces replaced by hyphens and converted to lowercase:
 
 ```yaml
 anchors:
-  - { text: Upcoming Events, anchor: upcoming-events }
+  - { text: Upcoming Events, anchor: "#upcoming-events" }
 ```
 
 ```markdown
 ## Upcoming Events
 ```
+
+---
 
 ## Content Formatting Examples
 
@@ -141,9 +157,8 @@ Email: [name@nasa.gov](mailto:name@nasa.gov)
 
 ## Images
 
-1. Place image files in `/assets/images/` directory
-2. Reference in front matter: `thumbnail: filename.jpg`
-3. Embed in content: `![Alt text](/assets/images/filename.jpg)`
+1. Place image files in `/images/` directory
+2. Embed in content: `![Alt text](/images/filename.jpg)`
 
 ## Best Practices
 
@@ -172,15 +187,15 @@ Email: [name@nasa.gov](mailto:name@nasa.gov)
 
 **Problem**: Images don't display
 
-> **Solution**: Check file path and ensure image exists in `/assets/images/` directory
+> **Solution**: Check file path and ensure image exists in `/images/` directory.
 
 **Problem**: Front matter errors
 
-> **Solution**: Ensure proper YAML syntax with correct indentation and no tabs
+> **Solution**: Ensure proper YAML syntax with correct indentation and no tabs. Any text with colons (`:`) or hashtags (`#`) should be wrapped in quotation marks (`"`) so it's not interpreted as YAML syntax.
 
-## Example Template
+## Templates for New Club Pages
 
-Here's a basic template to get started:
+### Simple Page (`club` layout)
 
 ```yaml
 ---
@@ -232,3 +247,5 @@ Information about joining the club, fees, benefits...
 **President:** Name<br>
 Email: [name@nasa.gov](mailto:name@nasa.gov)
 ```
+
+### With Sidebar Navigation (`club-with-nav` layout)
