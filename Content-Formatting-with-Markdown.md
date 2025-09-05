@@ -2,21 +2,6 @@ This guide will help you format content using **Markdown**, the simple formattin
 
 Markdown is a lightweight markup language that uses plain text formatting to create structured documents. It's designed to be easy to write and read, allowing you to focus on content while still creating professional-looking pages.
 
-## Text Styles
-
-```
-
-## Headings
-
-
-# Content Formatting with Markdown
-
-This guide will help you format content using Markdown, the simple formatting language used in our Jekyll GitHub Pages repository.
-
-## Introduction to Markdown
-
-Markdown is a lightweight markup language that uses plain text formatting to create structured documents. It's designed to be easy to write and read, allowing you to focus on content while still creating professional-looking pages.
-
 ## Basic Formatting
 
 ### Headings
