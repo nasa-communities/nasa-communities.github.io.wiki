@@ -17,20 +17,30 @@ While you can include a few images directly in this GitHub Pages repository (clu
 
 ## Recommended Platforms
 
-### For Photos and Image Galleries:
+### For Photos and Images:
 
-**Flickr** (Recommended for photo albums)
+**Flickr** (Recommended for photos and albums)
 - Free accounts include 1TB storage
 - Excellent for event photo galleries
 - Easy embedding and sharing options
 - Professional appearance with albums and sets
-- Example embedding:
+- Example link to an album:
 ```markdown
 View our [2024 Annual Picnic Photos](https://flickr.com/photos/yourclub/albums/72157123456789) on Flickr
 ```
-- Can add a link to your Flickr profile in your club's social media links section
+- Can also add a link to your Flickr profile in your club's social media links section
 
-**Google Photos**
+**Imgur** (Recommended for embedding images on pages)
+- Free accounts for unlimited images
+- Easy to get the direct image link and embed within GitHub Pages
+- Example embedding within a page:
+```markdown
+Daysail destinations:
+
+![Map of daysail destinations](https://i.imgur.com/PXKoMk3.jpeg)
+```
+
+**Google Photos** (Recommended for clubs already using Google Drive)
 - Free 15GB storage (shared with Google account)
 - Easy sharing from mobile devices
 - Good for quick event snapshots
