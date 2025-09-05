@@ -134,21 +134,6 @@ This creates:
 | Text         | Text          | Text           |
 | Left         | Center        | Right          |
 
-### Complex Tables
-
-For more complex tables, use these tips:
-
-- Add a blank line before and after the table
-- Escape pipe characters within cells with `\|`
-- For line breaks within cells, use HTML `<br>` tags
-
-```markdown
-| Name | Role | Contact |
-|------|------|---------|
-| John Smith | President | Email: john@example.com<br>Phone: 555-1234 |
-| Jane Doe | Vice President | Email: jane@example.com<br>Phone: 555-5678 |
-```
-
 ### Using Table Generators
 
 Creating complex Markdown tables manually can be time-consuming. Use online table generators to make the process easier:
@@ -168,15 +153,7 @@ Creating complex Markdown tables manually can be time-consuming. Use online tabl
    - Simple interface
    - Export options
 
-### How to Use a Table Generator:
-
-1. Visit one of the generator sites linked above
-2. Enter your data in the grid editor
-3. Configure alignment and formatting
-4. Click "Generate" to create the markdown code
-5. Copy the generated code into your markdown file
-
-## Adding Bootstrap Classes to Tables
+### Styling Options for Tables
 
 Our Jekyll site supports adding Bootstrap classes to tables for enhanced styling. Use the Kramdown syntax for adding classes:
 
@@ -189,8 +166,6 @@ Our Jekyll site supports adding Bootstrap classes to tables for enhanced styling
 ```
 
 The `{: .table}` adds Bootstrap's basic table class for better styling. Place it immediately after the table with no blank lines in between.
-
-### Additional Bootstrap Table Classes
 
 You can add multiple Bootstrap classes for different table styles:
 
@@ -220,74 +195,6 @@ Common Bootstrap table classes include:
 | Mary   | Secretary| Events    |
 | Robert | Member   | Technology|
 {: .table .table-striped .table-hover .table-responsive}
-```
-
-### Styling Individual Rows or Cells
-
-For more advanced styling, you can use HTML directly within your markdown:
-
-```markdown
-<table class="table table-bordered">
-  <thead class="table-dark">
-    <tr>
-      <th>Name</th>
-      <th>Position</th>
-      <th>Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr class="table-success">
-      <td>John Smith</td>
-      <td>President</td>
-      <td>Active</td>
-    </tr>
-    <tr class="table-warning">
-      <td>Jane Doe</td>
-      <td>Treasurer</td>
-      <td>On Leave</td>
-    </tr>
-  </tbody>
-</table>
-```
-
-This creates a table with a dark header, and differently colored rows based on status.
-
-## Other Useful Markdown Features
-
-### Collapsible Sections
-
-Create expandable content sections:
-
-```markdown
-<details>
-<summary>Click to expand</summary>
-
-This content is hidden until the user clicks to expand.
-You can include any markdown formatting here.
-
-- Lists
-- **Bold text**
-- Even tables!
-
-</details>
-```
-
-### Embedding Videos
-
-Embed YouTube videos:
-
-```markdown
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen></iframe>
-```
-
-### Footnotes
-
-Add footnotes to your content:
-
-```markdown
-Here is a sentence with a footnote.[^1]
-
-[^1]: This is the footnote content.
 ```
 
 ## Best Practices
