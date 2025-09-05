@@ -185,42 +185,4 @@ If you encounter issues with markdown formatting, try these resources:
 | Ordered List | `1. First item`, `2. Second item` |
 | Unordered List | `- First item`, `- Second item` |
 | Horizontal Line | `` --- `` |
-| Table | `\| Header \| Header \|`<br>`\|-----\|-----\|`<br>`\| Data \| Data \|`<br>`{: .table}` |
-
-## Content Formatting Examples
-
-### Events Lists:
-```markdown
-- **Date:** Event Name - Brief description
-- **May 1 2024:** Taste of Asian and the Pacific Islands
-```
-
-### Contact Information:
-```markdown
-**President:** Name<br>
-Code XXX<br>
-Phone: (301)XXX-XXXX<br>
-Email: [name@nasa.gov](mailto:name@nasa.gov)
-```
-
-
-
-
-## Best Practices
-
-### Content:
-- Keep descriptions concise but informative
-- Update contact information regularly
-- Include recent activities and upcoming events
-- Maintain consistent formatting across sections
-
-### Technical:
-- Use consistent anchor naming (lowercase, hyphens)
-- Test all links before publishing
-- Ensure proper Markdown syntax
-- Include alt text for images for accessibility
-
-### Navigation:
-- Limit anchors to 5-7 main sections
-- Use clear, descriptive anchor text
-- Order anchors logically (events, membership, past activities, contacts)
+| Table | ``` `\| Header \| Header \|`<br>`\|-----\|-----\|`<br>`\| Data \| Data \|`<br>`{: .table}` ``` |
