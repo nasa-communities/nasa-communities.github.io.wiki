@@ -59,7 +59,7 @@ Create headings using hash symbols (`#`). More hash symbols create smaller headi
 
 ```markdown
 ![Alt text for image](https://example.com/image.jpg)
-![Alt text for local image](/assets/images/logo.png)
+![Alt text for local image](/images/logo.png)
 [![Clickable image with link](image.jpg)](https://example.com)
 ```
 
