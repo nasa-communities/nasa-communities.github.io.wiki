@@ -81,21 +81,6 @@ Create a horizontal line with three or more asterisks, dashes, or underscores:
 ___
 ```
 
-### Code
-
-**Inline code** with backticks:
-```markdown
-Use the `print()` function
-```
-
-**Code blocks** with triple backticks:
-````markdown
-```python
-def hello_world():
-    print("Hello, world!")
-```
-````
-
 ## Tables in Markdown
 
 ### Basic Table Structure
@@ -109,15 +94,6 @@ Tables in Markdown use pipes (`|`) to separate columns and hyphens (`-`) to crea
 | Cell 4   | Cell 5   | Cell 6   |
 ```
 
-This renders as:
-
-| Header 1 | Header 2 | Header 3 |
-|----------|----------|----------|
-| Cell 1   | Cell 2   | Cell 3   |
-| Cell 4   | Cell 5   | Cell 6   |
-
-### Column Alignment
-
 You can align text in columns by using colons in the header row:
 
 ```markdown
@@ -126,13 +102,6 @@ You can align text in columns by using colons in the header row:
 | Text         | Text          | Text           |
 | Left         | Center        | Right          |
 ```
-
-This creates:
-
-| Left-aligned | Center-aligned | Right-aligned |
-|:-------------|:-------------:|---------------:|
-| Text         | Text          | Text           |
-| Left         | Center        | Right          |
 
 ### Using Table Generators
 
@@ -176,7 +145,7 @@ You can add multiple Bootstrap classes for different table styles. Common Bootst
 - `.table-sm` - More compact table
 - `.table-responsive` - Horizontal scrolling on small screens
 
-### Example with Multiple Classes
+**Example with Multiple Classes:**
 
 ```markdown
 | Member | Position | Committee |
@@ -216,7 +185,6 @@ If you encounter issues with markdown formatting, try these resources:
 | Ordered List | `1. First item`, `2. Second item` |
 | Unordered List | `- First item`, `- Second item` |
 | Horizontal Line | `` --- `` |
-| Code | `` `code` `` |
 | Table | `\| Header \| Header \|`<br>`\|-----\|-----\|`<br>`\| Data \| Data \|`<br>`{: .table}` |
 
 ## Content Formatting Examples
