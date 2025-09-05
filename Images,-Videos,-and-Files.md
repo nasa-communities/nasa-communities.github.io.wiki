@@ -1,7 +1,7 @@
 While you can include a few images directly in this GitHub Pages repository (club logo and up to one featured image), it's strongly recommended to use external platforms for multimedia content like photos and videos for several important reasons:
 
 **Storage Limitations:**
-- GitHub repositories have size limits (1GB soft limit, 5GB hard limit)
+- GitHub repositories have size limits (1GB soft limit, 5GB hard limit) which is shared across all clubs
 - Large media files quickly consume this space
 - Multiple high-resolution photos or videos can exceed limits
 
@@ -65,6 +65,24 @@ Watch highlights from our [2024 Conference Presentation](https://youtube.com/wat
 - Higher quality video playback
 - More professional appearance
 - Better for formal presentations
+
+### For Files:
+
+**Google Drive** (Recommended for most club documents)
+- Free 15GB free storage
+- Integration with Google Docs, Sheets and Slides for easy editing and real-time collaboration
+- Supports all major file formats (PDF, DOC, PPT, XLS, etc.)
+- Simple link sharing with permission controls per file and folder
+- Example link to a PDF:
+```markdown
+📄 [Meeting Minutes - March 2024](https://drive.google.com/file/d/1abc123def456ghi789jkl/view) (PDF)
+```
+- Example embedded PDF on a page (requires sharing set to 'Anyone can view'):
+```markdown
+<iframe src="https://drive.google.com/file/d/YOUR_FILE_ID/preview" width="640" height="480" allow="autoplay"></iframe>
+```
+
+---
 
 ## Implementation Guidelines
 
