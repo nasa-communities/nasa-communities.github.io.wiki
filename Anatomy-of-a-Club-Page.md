@@ -129,6 +129,27 @@ anchors:
 
 ---
 
+## Best Practices
+
+### Content:
+- Keep descriptions concise but informative
+- Update contact information regularly
+- Include recent activities and upcoming events
+- Maintain consistent formatting across sections
+
+### Technical:
+- Use consistent anchor naming (lowercase, hyphens)
+- Test all links before publishing
+- Ensure proper Markdown syntax
+- Include alt text for images for accessibility
+
+### Navigation:
+- Limit anchors to 5-7 main sections
+- Use clear, descriptive anchor text
+- Order anchors logically (events, membership, past activities, contacts)
+
+---
+
 ## Common Issues and Solutions
 
 **Problem**: Navigation links don't work
@@ -176,7 +197,7 @@ Detailed information about your club's mission and activities...
 
 ---
 
-## Events
+## Upcoming Events
 
 ### Upcoming Events
 - List upcoming events here
