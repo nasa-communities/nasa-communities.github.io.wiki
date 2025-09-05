@@ -19,7 +19,7 @@ While you can include a few images directly in this GitHub Pages repository (clu
 
 ### For Photos and Images:
 
-**Flickr** (Recommended for photos and albums)
+[**Flickr**](https://flickr.com/) (Recommended for photos and albums)
 - Free accounts include 1TB storage
 - Excellent for event photo galleries
 - Easy embedding and sharing options
@@ -30,7 +30,7 @@ View our [2024 Annual Picnic Photos](https://flickr.com/photos/yourclub/albums/7
 ```
 - Can also add a link to your Flickr profile in your club's social media links section
 
-**Imgur** (Recommended for embedding images on pages)
+[**Imgur**](https://imgur.com/) (Recommended for embedding images on pages)
 - Free accounts for unlimited images
 - Easy to get the direct image link and embed within GitHub Pages
 - Example embedding within a page:
@@ -40,7 +40,7 @@ Daysail destinations:
 ![Map of daysail destinations](https://i.imgur.com/PXKoMk3.jpeg)
 ```
 
-**Google Photos** (Recommended for clubs already using Google Drive)
+[**Google Photos**](https://www.google.com/intl/en/photos/about/) (Recommended for clubs already using Google Drive)
 - Free 15GB storage (shared with Google account)
 - Easy sharing from mobile devices
 - Good for quick event snapshots
@@ -48,7 +48,7 @@ Daysail destinations:
 
 ### For Videos:
 
-**YouTube** (Recommended for most video content)
+[**YouTube**](https://www.youtube.com/) (Recommended for most video content)
 - Free hosting with unlimited uploads
 - Professional appearance and reliable streaming
 - Easy embedding in web pages
@@ -60,15 +60,14 @@ Watch highlights from our [2024 Conference Presentation](https://youtube.com/wat
 <iframe width="560" height="315" src="https://www.youtube.com/embed/your-video-id" frameborder="0" allowfullscreen></iframe>
 ```
 
-**Vimeo**
+[**Vimeo**](https://vimeo.com/)
+- Free trial hosts up to 1GB total
 - Ad-free viewing experience
 - Higher quality video playback
-- More professional appearance
-- Better for formal presentations
 
 ### For Files:
 
-**Google Drive** (Recommended for most club documents)
+[**Google Drive**](https://drive.google.com/drive/u/0/home) (Recommended for most club documents)
 - Free 15GB free storage
 - Integration with Google Docs, Sheets and Slides for easy editing and real-time collaboration
 - Supports all major file formats (PDF, DOC, PPT, XLS, etc.)
@@ -82,7 +81,6 @@ Watch highlights from our [2024 Conference Presentation](https://youtube.com/wat
 <iframe src="https://drive.google.com/file/d/YOUR_FILE_ID/preview" width="640" height="480" allow="autoplay"></iframe>
 ```
 
----
 
 ## Implementation Guidelines
 
@@ -116,7 +114,7 @@ Watch highlights from our [2024 Conference Presentation](https://youtube.com/wat
 *Dr. Smith's presentation on "Future Technologies" from our May 2024 meeting*
 ```
 
-#### Creating Media Galleries:
+#### Sharing Media Galleries:
 ```markdown
 ## Photo Gallery
 
@@ -136,13 +134,13 @@ Reserve local GitHub repository images only for:
 
 **Essential Static Content:**
 - Club logo/thumbnail (optimize to <100KB, minimum 300px by 300px)
-- One featured image/photo for club web page (optional)
+- 1-3 featured images/photos for club web page (optional)
 
 **Optimization Tips for Local Images:**
 - Use compressed formats (WebP, optimized JPG/PNG)
 - Resize images appropriately (max 800px width for most uses)
 - Keep file sizes under 100KB when possible
-- Use descriptive filenames: `gcac-logo-2024.jpg`
+- Use descriptive filenames starting with your club name: `gcac-logo-2024.jpg`
 
 ### Privacy and Permissions
 
