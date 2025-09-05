@@ -69,10 +69,12 @@ anchors:
 
 Here's how these fields will appear on the club pages:
 
-**`club` layout:
+**`club` layout:**
+
 ![club layout](https://raw.githubusercontent.com/nasa-communities/nasa-communities.github.io/refs/heads/main/images/wiki_club_page.png "club layout")
 
-**`club-with-nav` layout:
+**`club-with-nav` layout:**
+
 ![club-with-nav layout](https://raw.githubusercontent.com/nasa-communities/nasa-communities.github.io/refs/heads/main/images/wiki_club_with_nav.png "club-with-nav")
 
 ---
