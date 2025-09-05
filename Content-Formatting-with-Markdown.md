@@ -167,17 +167,7 @@ Our Jekyll site supports adding Bootstrap classes to tables for enhanced styling
 
 The `{: .table}` adds Bootstrap's basic table class for better styling. Place it immediately after the table with no blank lines in between.
 
-You can add multiple Bootstrap classes for different table styles:
-
-```markdown
-| Header 1 | Header 2 | Header 3 |
-|----------|----------|----------|
-| Cell 1   | Cell 2   | Cell 3   |
-| Cell 4   | Cell 5   | Cell 6   |
-{: .table .table-striped}
-```
-
-Common Bootstrap table classes include:
+You can add multiple Bootstrap classes for different table styles. Common Bootstrap table classes include:
 
 - `.table` - Basic styling (always include this)
 - `.table-striped` - Zebra-striped rows
