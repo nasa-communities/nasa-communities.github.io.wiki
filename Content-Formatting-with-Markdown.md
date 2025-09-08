@@ -282,7 +282,7 @@ If you encounter issues with markdown formatting, try these resources:
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [CommonMark Specification](https://commonmark.org/)
 - [Kramdown Documentation](https://kramdown.gettalong.org/syntax.html) (Jekyll uses this)
-- [Bootstrap Documentation(https://getbootstrap.com/docs/4.6/getting-started/introduction/) for additional styling
+- [Bootstrap Documentation](https://getbootstrap.com/docs/4.6/getting-started/introduction/) for additional styling
 
 ## Quick Reference
 
@@ -296,4 +296,6 @@ If you encounter issues with markdown formatting, try these resources:
 | Ordered List | `1. First item`, `2. Second item` |
 | Unordered List | `- First item`, `- Second item` |
 | Horizontal Line | `` --- `` |
-| Table | ``` `\| Header \| Header \|`<br>`\|-----\|-----\|`<br>`\| Data \| Data \|`<br>`{: .table}` ``` |
+| Table | ```markdown `\| Header \| Header \|`<br>`\|-----\|-----\|`<br>`\| Data \| Data \|`<br>`{: .table}` ``` |
+| Button | ```<a href="https://www.example.com" class="btn btn-primary">Button Text</a>
+
