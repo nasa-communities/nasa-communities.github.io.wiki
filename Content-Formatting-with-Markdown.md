@@ -132,7 +132,7 @@ Creating complex Markdown tables manually can be time-consuming. Use online tabl
 
 ### Styling Options for Tables
 
-Our Jekyll site supports adding Bootstrap classes to tables for enhanced styling. Use the Kramdown syntax for adding classes:
+Our Jekyll site supports adding [Bootstrap classes to tables](https://getbootstrap.com/docs/4.6/content/tables/) for enhanced styling. Use the Kramdown syntax for adding classes:
 
 ```markdown
 | Header 1 | Header 2 | Header 3 |
@@ -142,7 +142,7 @@ Our Jekyll site supports adding Bootstrap classes to tables for enhanced styling
 {: .table}
 ```
 
-The `{: .table}` adds Bootstrap's basic table class for better styling. Place it immediately after the table with no blank lines in between.
+The `{: .table}` adds Bootstrap's basic `table` class for better styling. Place it immediately after the table with no blank lines in between.
 
 You can add multiple Bootstrap classes for different table styles. Common Bootstrap table classes include:
 
@@ -190,6 +190,12 @@ Regular markdown continues here.
 - `<table>`, `<tr>`, `<td>`, `<th>`
 - `<ul>`, `<ol>`, `<li>`
 - `<h1>` through `<h6>`
+
+**Buttons**
+```markdown
+<a href="/clubs/sailing/reference-book" class="btn btn-primary">Club Reference Book</a>
+```
+You can use [Bootstrap button styles](https://getbootstrap.com/docs/4.6/components/buttons/) to customize the look and feel of your buttons.
 
 ### Key Limitations
 
