@@ -180,12 +180,12 @@ Regular markdown continues here.
 
 ### Supported HTML Elements
 
-#### Inline Elements
+**Inline Elements**
 - `<span>`, `<a>`, `<strong>`, `<em>`, `<code>`
 - `<img>`, `<br>`, `<sup>`, `<sub>`
 - Most formatting tags work as expected
 
-#### Block Elements
+**Block Elements**
 - `<div>`, `<p>`, `<blockquote>`
 - `<table>`, `<tr>`, `<td>`, `<th>`
 - `<ul>`, `<ol>`, `<li>`
@@ -193,7 +193,7 @@ Regular markdown continues here.
 
 ### Key Limitations
 
-#### 1. **Markdown Inside HTML Blocks**
+1. **Markdown Inside HTML Blocks**
 ```markdown
 <!-- This WON'T work -->
 <div>
@@ -206,13 +206,13 @@ Regular markdown continues here.
 </div>
 ```
 
-#### 2. **GitHub Pages Restrictions**
+2. **GitHub Pages Restrictions**
 - No `<script>` tags (security)
 - No `<iframe>` tags
 - No `<object>` or `<embed>` tags
 - Limited JavaScript support
 
-#### 3. **Kramdown-Specific Issues**
+3. **Kramdown-Specific Issues**
 ```markdown
 <!-- Problematic: HTML attributes on same line as content -->
 <div class="warning">**Bold text** won't work</div>
@@ -225,7 +225,7 @@ Regular markdown continues here.
 </div>
 ```
 
-#### 4. **Inline HTML Mixing**
+4. **Inline HTML Mixing**
 ```markdown
 <!-- Avoid mixing markdown and HTML syntax -->
 <strong>**This is confusing**</strong>
@@ -237,14 +237,14 @@ Regular markdown continues here.
 
 ### Best Practices for HTML in Markdown
 
-#### 1. **Use HTML for Styling**
+1. **Use HTML for Styling**
 ```markdown
 <p style="color: blue; font-size: 18px;">
 Styled paragraph that Markdown can't handle.
 </p>
 ```
 
-#### 2. **HTML Tables for Complex Layouts**
+2. **HTML Tables for Complex Layouts**
 ```html
 <table>
   <tr>
@@ -257,7 +257,7 @@ Styled paragraph that Markdown can't handle.
 </table>
 ```
 
-#### 3. **Custom Classes and IDs**
+3. **Custom Classes and IDs**
 ```html
 <div class="alert alert-warning" id="important-notice">
   <strong>Warning:</strong> This is important information.
