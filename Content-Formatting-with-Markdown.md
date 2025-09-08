@@ -245,6 +245,7 @@ Styled paragraph that Markdown can't handle.
 ```
 
 2. **HTML Tables for Complex Layouts**
+
 Markdown tables can't handle merged cells and other more complex table formats. Use HTML tables instead:
 ```html
 <table>
@@ -259,6 +260,7 @@ Markdown tables can't handle merged cells and other more complex table formats. 
 ```
 
 3. **Custom Classes and IDs**
+
 This site's theme is based on Bootstrap, so you can browse the [Bootstrap documentation](https://getbootstrap.com/docs/4.6/getting-started/introduction/) and use most of the classes and IDs without any issue:
 ```html
 <div class="alert alert-warning" id="important-notice">
