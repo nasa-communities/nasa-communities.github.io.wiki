@@ -296,6 +296,6 @@ If you encounter issues with markdown formatting, try these resources:
 | Ordered List | `1. First item`, `2. Second item` |
 | Unordered List | `- First item`, `- Second item` |
 | Horizontal Line | `` --- `` |
-| Table | `\| Header \| Header \|`<br>`\|-------\|-------\|`<br>`\| Data   \| Data   \|`<br>`{: .table}` |
+| Table | `\| Header \| Header \|`<br>`\|--------\|--------\|`<br>`\| Data   \| Data   \|`<br>`{: .table}` |
 | Button | `<a href="https://www.example.com" class="btn btn-primary">Button Text</a>`
 
