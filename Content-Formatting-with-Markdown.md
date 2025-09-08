@@ -81,6 +81,14 @@ Create a horizontal line with three or more asterisks, dashes, or underscores:
 ___
 ```
 
+### Best Practices for Markdown
+
+1. **Maintain consistent formatting** throughout your document
+2. **Preview your changes** before committing them
+3. **Use headings hierarchically** - don't skip levels (e.g., go from H1 to H3)
+4. **Break up long content** with headings and lists for readability
+5. **Test complex formatting** on a small scale before applying to large sections
+
 ## Tables in Markdown
 
 ### Basic Table Structure
@@ -156,13 +164,105 @@ You can add multiple Bootstrap classes for different table styles. Common Bootst
 {: .table .table-striped .table-hover .table-responsive}
 ```
 
-## Best Practices
+## Using HTML Inside Markdown
 
-1. **Maintain consistent formatting** throughout your document
-2. **Preview your changes** before committing them
-3. **Use headings hierarchically** - don't skip levels (e.g., go from H1 to H3)
-4. **Break up long content** with headings and lists for readability
-5. **Test complex formatting** on a small scale before applying to large sections
+Markdown allows you to mix HTML directly into your content. Most HTML tags work seamlessly:
+
+```markdown
+This is **markdown** with <span style="color: red;">HTML styling</span>.
+
+<div class="custom-class">
+  You can use HTML blocks too.
+</div>
+
+Regular markdown continues here.
+```
+
+### Supported HTML Elements
+
+#### Inline Elements
+- `<span>`, `<a>`, `<strong>`, `<em>`, `<code>`
+- `<img>`, `<br>`, `<sup>`, `<sub>`
+- Most formatting tags work as expected
+
+#### Block Elements
+- `<div>`, `<p>`, `<blockquote>`
+- `<table>`, `<tr>`, `<td>`, `<th>`
+- `<ul>`, `<ol>`, `<li>`
+- `<h1>` through `<h6>`
+
+### Key Limitations
+
+#### 1. **Markdown Inside HTML Blocks**
+```markdown
+<!-- This WON'T work -->
+<div>
+  **This markdown won't be processed**
+</div>
+
+<!-- This WILL work -->
+<div markdown="1">
+  **This markdown will be processed**
+</div>
+```
+
+#### 2. **GitHub Pages Restrictions**
+- No `<script>` tags (security)
+- No `<iframe>` tags
+- No `<object>` or `<embed>` tags
+- Limited JavaScript support
+
+#### 3. **Kramdown-Specific Issues**
+```markdown
+<!-- Problematic: HTML attributes on same line as content -->
+<div class="warning">**Bold text** won't work</div>
+
+<!-- Better: Separate lines -->
+<div class="warning">
+
+**Bold text** will work
+
+</div>
+```
+
+#### 4. **Inline HTML Mixing**
+```markdown
+<!-- Avoid mixing markdown and HTML syntax -->
+<strong>**This is confusing**</strong>
+
+<!-- Use one or the other -->
+<strong>This is HTML</strong>
+**This is Markdown**
+```
+
+### Best Practices for HTML in Markdown
+
+#### 1. **Use HTML for Styling**
+```markdown
+<p style="color: blue; font-size: 18px;">
+Styled paragraph that Markdown can't handle.
+</p>
+```
+
+#### 2. **HTML Tables for Complex Layouts**
+```html
+<table>
+  <tr>
+    <td rowspan="2">Merged cell</td>
+    <td>Cell 1</td>
+  </tr>
+  <tr>
+    <td>Cell 2</td>
+  </tr>
+</table>
+```
+
+#### 3. **Custom Classes and IDs**
+```html
+<div class="alert alert-warning" id="important-notice">
+  <strong>Warning:</strong> This is important information.
+</div>
+```
 
 ## Getting Help
 
