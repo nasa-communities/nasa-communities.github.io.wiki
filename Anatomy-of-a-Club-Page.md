@@ -31,7 +31,7 @@ description: Brief description of the club's purpose
 thumbnail: club_logo.jpg
 categories: goddard
 
-layout: club
+layout: club-with-nav
 
 contact-email: primary.contact@nasa.gov
 external-site: https://clubsite.org
@@ -177,29 +177,25 @@ thumbnail: your-logo.jpg
 categories: goddard
 
 contact-email: your.contact@nasa.gov
+external-site: https://clubsite.org
 
-anchors:
-  - { text: About, anchor: about }
-  - { text: Events, anchor: events }
-  - { text: Membership, anchor: membership }
-  - { text: Contact, anchor: contact }
+socials:
+  twitter: https://twitter.com/clubname
+  github: https://github.com/clubname
+  facebook: https://facebook.com/clubname
+  instagram: https://instagram.com/clubname
+  youtube: https://youtube.com/clubname
+  flickr: https://www.flickr.com/photos/clubname
 
-layout: club-with-nav
+layout: club
+
 ---
 
 Brief introduction about your club...
 
 ---
 
-## About
-
-Detailed information about your club's mission and activities...
-
----
-
 ## Upcoming Events
-
-### Upcoming Events
 - List upcoming events here
 
 ### Past Events  
@@ -213,10 +209,70 @@ Information about joining the club, fees, benefits...
 
 ---
 
-## Contact
+## Officers and Contacts
 
 **President:** Name<br>
 Email: [name@nasa.gov](mailto:name@nasa.gov)
+
+etc.
+
 ```
 
 ### With Sidebar Navigation (`club-with-nav` layout)
+
+You can delete any optional lines in the front matter that aren't needed, or add a `#` to the start of the line to comment it out.
+
+```yaml
+---
+name: Your Club Name
+title: YCN
+description: Brief description of your club's purpose and activities.
+thumbnail: your-logo.jpg
+categories: goddard
+
+contact-email: your.contact@nasa.gov
+external-site: https://clubsite.org
+
+socials:
+  twitter: https://twitter.com/clubname
+  github: https://github.com/clubname
+  facebook: https://facebook.com/clubname
+  instagram: https://instagram.com/clubname
+  youtube: https://youtube.com/clubname
+  flickr: https://www.flickr.com/photos/clubname
+
+layout: club-with-nav
+
+anchors:
+  - { text: Upcoming Events, anchor: upcoming-events }
+  - { text: Membership, anchor: membership }
+  - { text: Officers and Contacts, anchor: officers-and-contacts }
+
+---
+
+Brief introduction about your club...
+
+---
+
+## Upcoming Events
+- List upcoming events here
+
+### Past Events  
+- List past events here
+
+---
+
+## Membership
+
+Information about joining the club, fees, benefits...
+
+---
+
+## Officers and Contacts
+
+**President:** Name<br>
+Email: [name@nasa.gov](mailto:name@nasa.gov)
+
+etc.
+
+```
