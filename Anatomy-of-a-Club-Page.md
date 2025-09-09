@@ -87,9 +87,9 @@ After the front matter, add your club's content using [Markdown formatting](http
 
 1. **Introduction Paragraph**: Brief overview of the club
 2. **Upcoming Events**: Current and future activities
-3. **Membership & Benefits**: How to join, fees, member perks
+3. **Membership and Benefits**: How to join, fees, member perks
 4. **Past Activities**: Historical events and activities
-5. **Officials**: Current leadership and contact information
+5. **Officials and Contacts**: Current leadership and contact information
 6. **Additional Sections**: As needed (Newsletters, Bylaws, etc.)
 
 ### Section Formatting:
@@ -168,6 +168,8 @@ anchors:
 
 ### Simple Page (`club` layout)
 
+You can delete any optional lines in the front matter that aren't needed, or add a `#` to the start of the line to comment it out.
+
 ```yaml
 ---
 name: Your Club Name
@@ -245,8 +247,10 @@ layout: club-with-nav
 
 anchors:
   - { text: Upcoming Events, anchor: upcoming-events }
-  - { text: Membership, anchor: membership }
+  - { text: Membership and Benefits, anchor: membership-and-benefits }
+  - { text: Past Activities, anchor: past-activities }
   - { text: Officers and Contacts, anchor: officers-and-contacts }
+  - { text: Resources, anchor: resources }
 
 ---
 
@@ -257,14 +261,18 @@ Brief introduction about your club...
 ## Upcoming Events
 - List upcoming events here
 
-### Past Events  
-- List past events here
+View [Past Activities](#past-activities) below. 
 
 ---
 
-## Membership
+## Membership and Benefits
 
 Information about joining the club, fees, benefits...
+
+---
+
+## Past Activities
+- List past events here
 
 ---
 
@@ -274,5 +282,10 @@ Information about joining the club, fees, benefits...
 Email: [name@nasa.gov](mailto:name@nasa.gov)
 
 etc.
+
+---
+
+## Resources
+- Add links to important club docs and external sites here
 
 ```
