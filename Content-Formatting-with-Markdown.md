@@ -213,9 +213,8 @@ You can use [Bootstrap button styles](https://getbootstrap.com/docs/4.6/componen
 ```
 
 2. **GitHub Pages Restrictions**
-- No `<script>` tags (security)
-- No `<iframe>` tags
-- No `<object>` or `<embed>` tags
+- No `<script>` tags referencing `http://` URLs
+- `<iframe` and `<embed>` tags may not work as expected
 - Limited JavaScript support
 
 3. **Kramdown-Specific Issues**
